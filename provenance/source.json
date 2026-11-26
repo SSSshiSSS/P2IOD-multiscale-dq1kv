@@ -1,0 +1,31 @@
+{
+  "source": "before snapshot of global48_region48_voc15p5_seed42_20261118_134801",
+  "upstream": "https://github.com/EMLS-ICTCAS/P2IOD",
+  "upstream_reference_commit": "b8357a1ae37b08d6755ece1d9de8a2cf32dbee11",
+  "code_sha256": {
+    "engine.py": "531a8e2971d259c4fdbcac807d529e29cb735198b426a07bce64e687e423af63",
+    "test.py": "243f784728c753ec9a7eaa50433233d60ff79d157e04ae30fdc194cbad8c3690",
+    "utils.py": "dd71747bfcd8fe5eb74c2c8b8832a1a694330e87a9e67524512c56525a682a72",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "train.py": "6fe4ea2ccc3f2156098d653de40dae22072e5dfc321ba8b456d048efc6432316",
+    "datasets/coco_hug.py": "79ebff05f3fc4fe13d92a6fac21232932b8e843d18ef17c527f40d7140e4437a",
+    "datasets/coco_eval.py": "776ea9e9e449e9f106f69a622de503a542d1f76cdd6a5dc863fa276bf43da5fe",
+    "datasets/samplers.py": "790d1ee56c57fafc4f126741031339c2acae39b845c256ee28cebb2fb323a635",
+    "datasets/pascal_voc_to_MS_COCO.py": "a3f59a2f33910cc98b6265002985cc65e54e7ec7c104b280ff241fa4ed42ebda",
+    "datasets/split_incremental_task.py": "265a7fade4e74a009c8323c56a72bf1d1791891c103576187a086f9401b55ac9",
+    "datasets/__init__.py": "cebd40973059943b627f3c83079cbf496d8a6c593f4b87788c6fe7c453b13073",
+    "datasets/torchvision_datasets/coco.py": "3ef976cc4c1ba8cb483af6a636f9dbafde7db13ce8c57998d65e2ca419359b95",
+    "datasets/torchvision_datasets/__init__.py": "ff554716f31b43c6e05cb0e6a6e4d04c0df392181a5bb43e7f6e6af07a5f3bb1",
+    "fuse_method/value_based_fuse_consist_average.py": "4f82131ab27600362012dc5fa0cd9ac48e5acb697bda327d61ef56e58a314ca0",
+    "models/feature_extraction_deformable_detr.py": "81638ec9a3081c0f4f9cff60986c5b33de4d36be7022a364f3d83662ec469782",
+    "models/prompt.py": "2b76a46f11857e6524dadb665572722dd73d7ec210fb10b196177ce89a861f17",
+    "models/configuration_deformable_detr.py": "a90ef6a67b6cc8a61740527a572adee8bd501bf3f8ac4fb0685828c3af614512",
+    "models/utils.py": "dd71747bfcd8fe5eb74c2c8b8832a1a694330e87a9e67524512c56525a682a72",
+    "models/load_custom.py": "14d6796e9a57d2ebaa88edb3911dbb558d7aa6c7155c57e0ffd0b7da49921a2a",
+    "models/convert_deformable_detr_to_pytorch.py": "dbae1d5b65ccbb841c80ee8868c6b878e8eb20712bcfe44bc3ff452c3e82e3a4",
+    "models/image_processing_deformable_detr.py": "9919d889da6f684553bd42df5237aa9d795313dc793ad02b677a771a18ddfa2f",
+    "models/__init__.py": "a3cf2cb4a5c3470aa71dd3bed71f1578c173a40218c93120cddaaf9f4c0aa45c",
+    "models/modeling_deformable_detr.py": "dd8230a4e7c769995c95e38e922d250ba83cb6df55c8afa8b572ee1783af5e84"
+  },
+  "scope": "Historical global Top-96. No region48 selector. All source files copied unchanged. Snapshot contains legacy optional variants; the four launchers select the documented methods."
+}

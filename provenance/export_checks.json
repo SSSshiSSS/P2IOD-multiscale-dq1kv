@@ -1,0 +1,31 @@
+{
+  "baseline.sh": {
+    "parser_passed": true,
+    "scale_aware_prompt": false,
+    "use_scep": false,
+    "scale_prompt_no_hist": false,
+    "seed": 42
+  },
+  "dq_1kv.sh": {
+    "parser_passed": true,
+    "scale_aware_prompt": false,
+    "use_scep": true,
+    "scale_prompt_no_hist": false,
+    "seed": 42
+  },
+  "multiscale_mlp.sh": {
+    "parser_passed": true,
+    "scale_aware_prompt": true,
+    "use_scep": false,
+    "scale_prompt_no_hist": true,
+    "seed": 42
+  },
+  "multiscale_mlp_dq_1kv.sh": {
+    "parser_passed": true,
+    "scale_aware_prompt": true,
+    "use_scep": true,
+    "scale_prompt_no_hist": false,
+    "seed": 42
+  },
+  "source_hashes_unchanged": true
+}
